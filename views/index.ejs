@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Scientific Calculator</title>
+</head>
+<body>
+
+<h2>Scientific Calculator</h2>
+
+<form action="/calculate" method="POST">
+    <input type="number" name="num1" required placeholder="Number 1">
+    <input type="number" name="num2" placeholder="Number 2 (if needed)">
+
+    <br><br>
+
+    <input type="radio" name="operation" value="sqrt" checked> √
+    <input type="radio" name="operation" value="power"> Power
+    <input type="radio" name="operation" value="factorial"> !
+    <input type="radio" name="operation" value="sin"> sin
+    <input type="radio" name="operation" value="cos"> cos
+    <input type="radio" name="operation" value="tan"> tan
+
+    <br><br>
+
+    <button type="submit">Calculate</button>
+</form>
+
+<h3>Result: <%= typeof result !== 'undefined' ? result : '' %></h3>
+
+</body>
+</html>
